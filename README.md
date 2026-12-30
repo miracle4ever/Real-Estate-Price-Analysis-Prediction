@@ -4,6 +4,9 @@ A Data Mining Group project from Fall 2026 Semester. We built and evaluated 4 ma
 ## Project Overview
 Traditional real estate valuations often fail to capture non-linear market dynamics, such as the compounding value of waterfront views, construction grade, and localized ZIP code premiums. This project builds and evaluates four regression algorithms to accurately estimate market values and quantify feature importance.
 
+## Group Presentation Video
+https://youtu.be/yeiNKSZ5nZg?si=jjoUEtIc72-kEtD2 
+
 ## Dataset
 * **Source:** [King County House Sales Dataset (Kaggle)](https://www.kaggle.com/datasets/harlfoxem/housesalesprediction)
 * **Size:** 21,613 records, 21 original attributes (no missing values)
