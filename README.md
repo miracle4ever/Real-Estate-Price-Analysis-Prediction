@@ -31,3 +31,6 @@ Traditional real estate valuations often fail to capture non-linear market dynam
 * **Top Price Drivers:** Living area (~33%), construction grade (~28%), and latitude (~14%) account for ~75% of the model's predictive signal.
 
 ## How to Run
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/miracle4ever/Real-Estate-Price-Analysis-Prediction.git]
