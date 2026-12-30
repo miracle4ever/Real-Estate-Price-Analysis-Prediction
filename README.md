@@ -23,7 +23,6 @@ Traditional real estate valuations often fail to capture non-linear market dynam
 | Multiple Linear Regression | 0.8109 | $168,457 | $98,194 |
 | Ridge Regression | 0.8103 | $168,751 | $98,297 |
 
-![Model Comparison](images/model_comparison_r2.png)
 
 ## Key Findings
 * **Preprocessing drove ~2/3 of the improvement:** Lifting the original Kaggle notebook baseline linear model ($R^2 \approx 0.69$) to $0.81$ purely through outlier removal and feature engineering.
